@@ -45,9 +45,9 @@ while (true)
         break;
     }
 
-    Console.WriteLine("##############################################");
-    Console.WriteLine($"Раунд {Round} / Игрок {player} / {CurrentEnemy}");
-    Console.WriteLine("##############################################");
+    Console.WriteLine("+------------------------------------------------+");
+    Console.WriteLine($"| Раунд {Round} / Игрок {player} / {CurrentEnemy} ");
+    Console.WriteLine("+------------------------------------------------+");
 
     dice = Random.Shared.Next(0, 20) + Random.Shared.Next(0, 20);
 
@@ -96,68 +96,3 @@ while (true)
 
 }
 
-
-
-class Enemy
-{
-    public Enemy(string name, double maxhealth)
-    {
-        Name = name;
-        MaxHealth = maxhealth;
-        Health = MaxHealth;
-    }
-    private double _basedamage;
-    public string Name { get; }
-    public double MaxHealth { get; }
-    public double Health { get; set; }
-    public bool IsDead => Health <= 0;
-
-    public int CD { get; } = 10; // число
-    public int EvadeChance { get; } = 10; // %
-
-    public override string ToString()
-    {
-        return $"{Name} ({Health}/{MaxHealth})";
-    }
-
-    public double Attack(double modifier)
-    {
-        return _basedamage * modifier;
-    }
-}
-
-class Player
-{
-
-    public Player(string name, double maxhealth)
-    {
-        Name = name;
-        MaxHealth = maxhealth;
-        Health = MaxHealth;
-    }
-    private readonly double _basedamage = 10.0;
-    public string Name { get; }
-    public double MaxHealth { get; }
-    public double Health { get; set; }
-    public int CD { get; set; }
-    public int EvadeChance { get; } = 30;
-    public bool IsDead => Health <= 0;
-    public override string ToString()
-    {
-        return $"{Name} ({Health}/{MaxHealth})";
-    }
-    public double Attack(double modifier)
-    {
-        return _basedamage * modifier;
-    }
-
-
-}
-
-static class EnemyFactory
-{
-    public static Enemy Create(string name)
-    {
-        return new Enemy(name, maxhealth: Random.Shared.Next(120, 225));
-    }
-}

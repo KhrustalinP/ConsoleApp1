@@ -12,3 +12,4 @@
 /home/khrust/C#/cs_repo/program1/obj/Debug/net10.0/program1.pdb
 /home/khrust/C#/cs_repo/program1/obj/Debug/net10.0/program1.genruntimeconfig.cache
 /home/khrust/C#/cs_repo/program1/obj/Debug/net10.0/ref/program1.dll
+/home/khrust/C#/cs_repo/program1/obj/Debug/net10.0/program1.sourcelink.json
