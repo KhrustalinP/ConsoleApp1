@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "rq7/GticAWs=",
+  "success": true,
+  "projectFilePath": "/home/khrust/C#/cs_repo/program1/program1.csproj",
+  "expectedPackageFiles": [
+    "/home/khrust/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.0/microsoft.aspnetcore.app.ref.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
